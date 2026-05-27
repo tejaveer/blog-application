@@ -1,0 +1,8 @@
+{
+  "name": "mern-blog-app",
+  "private": true,
+  "workspaces": [
+    "backend",
+    "frontend"
+  ]
+}
